@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionHomePage">
+        <div class="book-store-bg-container">
+            <h1 class="popular-book-heading"> Popular Book</h1>
+            <div class="popular-book-card d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" alt="book-apj"
+                        class="popular-book-image" />
+                </div>
+                <div class="padding">
+                    <h1 class="popular-book-name">Wings Of Fire </h1>
+                    <p class="popular-book-name-descriptive"> An Autobiography of Abdul Kalam </p>
+                    <p class="popular-book-author-name">by Arun Tiwari</p>
+                    <button class="btn btn-primary" onclick="display('sectionWingsOfFire')">Read Now</button>
+                </div>
+            </div>
+            <h1 class="recommended-books-heading">Recommend Books</h1>
+            <div class="d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png"
+                        alt="book-chetan-bhagat" class="recommended-books-image" />
+                </div>
+                <div class="recommended-books-padding">
+                    <h1 class="recommended-books-name"> The 3 mistakes of my life </h1>
+                    <p class="recommended-books-author-name"> Indian author <br />by Chetan Bhagat</p>
+                    <button class="btn btn-primary" onclick="display('sectionThe3MistakesOfMyLife')">Read Now</button>
+                </div>
+            </div>
+            <div class="d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png"
+                        alt="harrypotter-book" class="recommended-books-image" />
+                </div>
+                <div class="recommended-books-padding">
+                    <h1 class="recommended-books-name">Harry Potter </h1>
+                    <p class="recommended-books-author-name"> and the Scorcerer's Stone <br />by J.k Rowling</p>
+                    <button class="btn btn-primary" onclick="display('sectionHarryPotter')">Read Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionWingsOfFire">
+        <div class="book-store-bg-container">
+            <div class="details-page-center">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png"
+                    class="details-page-image" />
+                <div class="padding">
+                    <h1 class="details-page-book-name"> Wings Of Fire</h1>
+                    <p class="popular-book-author-name">by Arun Tiwari</p>
+                </div>
+            </div>
+            <p class="details-page-descriptive">Every common man who by his sheer grit and hardwork
+                achieves success should share his story with the rest for
+                thay may find inspiration and strength to go on, in his
+                story. The 'Wings Of Fire' one such autobiography by
+                visionary scientist Dr.APJAbdulKalam, who from very
+                humble beginnings rose to be the President Of India.The
+                book is full of insights, personal moments and life
+                experiences of Dr.Kalam.It gives us an understanding on
+                his journey of success.</p>
+            <div class="details-page-center">
+                <button class="btn btn-warning" onclick="display('sectionHomePage')">Back</button>
+                <button class="btn btn-primary">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionThe3MistakesOfMyLife">
+        <div class="book-store-bg-container">
+            <div class="details-page-center">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png"
+                    class="details-page-image" />
+                <div class="padding">
+                    <h1 class="details-page-book-name"> The 3 mistakes of my life</h1>
+                    <p class="popular-book-author-name">by Chetan Bhagat</p>
+                </div>
+            </div>
+            <p class="details-page-descriptive">Every common man who by his sheer grit and hardwork
+                achieves success should share his story with the rest for
+                thay may find inspiration and strength to go on, in his
+                story. The 'Wings Of Fire' one such autobiography by
+                visionary scientist Dr.APJAbdulKalam, who from very
+                humble beginnings rose to be the President Of India.The
+                book is full of insights, personal moments and life
+                experiences of Dr.Kalam.It gives us an understanding on
+                his journey of success.</p>
+            <div class="details-page-center">
+                <button class="btn btn-warning" onclick="display('sectionHomePage')">Back</button>
+                <button class="btn btn-primary">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionHarryPotter">
+        <div class="book-store-bg-container">
+            <div class="details-page-center">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png"
+                    class="details-page-image" />
+                <div class="padding">
+                    <h1 class="details-page-book-name">Harry Potter</h1>
+                    <p class="popular-book-author-name">by J.K.Rowling</p>
+                </div>
+            </div>
+            <p class="details-page-descriptive">Every common man who by his sheer grit and hardwork
+                achieves success should share his story with the rest for
+                thay may find inspiration and strength to go on, in his
+                story. The 'Wings Of Fire' one such autobiography by
+                visionary scientist Dr.APJAbdulKalam, who from very
+                humble beginnings rose to be the President Of India.The
+                book is full of insights, personal moments and life
+                experiences of Dr.Kalam.It gives us an understanding on
+                his journey of success.</p>
+            <div class="details-page-center">
+                <button class="btn btn-warning" onclick="display('sectionHomePage')">Back</button>
+                <button class="btn btn-primary">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript"
+        src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script>
+</body>
+
+</html>
